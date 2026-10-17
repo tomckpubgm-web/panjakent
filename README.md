@@ -1,1 +1,1 @@
-# panjakent
+# strit
